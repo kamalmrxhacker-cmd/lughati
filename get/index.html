@@ -33,8 +33,7 @@
   <div class="ar">لُغتي</div>
   <p class="lead">Learn Standard Arabic and the Palestinian dialect by playing, and translate anything.</p>
 
-  <a class="btn primary" id="apk" href="../lughati.apk" download>Download for Android</a>
-  <a class="btn secondary" id="gh" href="#" style="display:none">Download from GitHub</a>
+  <a class="btn primary" id="apk" href="https://github.com/kamalmrxhacker-cmd/lughati/releases/latest/download/lughati.apk">Download for Android</a>
   <div class="ver" id="ver"></div>
   <a class="btn secondary" href="../">Open in your browser (iPhone &amp; any phone)</a>
 
@@ -61,7 +60,6 @@
   fetch('../version.json?t=' + Date.now()).then(r => r.ok ? r.json() : null).then(v => {
     if (!v) return;
     if (v.apk) document.getElementById('apk').href = v.apk;
-    if (v.apkGithub) { const g = document.getElementById('gh'); g.href = v.apkGithub; g.style.display = 'block'; }
     document.getElementById('ver').textContent =
       'Version ' + v.version + (v.apkMB ? ' · ' + v.apkMB + ' MB' : '');
   }).catch(() => {});
