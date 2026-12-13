@@ -1,10 +1,10 @@
 {
-  "version": "1.0.4",
-  "build": 5,
+  "version": "1.0.5",
+  "build": 6,
   "minBuild": 0,
-  "notes": "Fixes: Lulu no longer skips her first line, Palestinian dialect is now first in Learn, and the Naughty Lucky Wheel is visible to everyone (be #1 today to spin)",
-  "apk": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.4/lughati.apk",
+  "notes": "New: Arabic letters unit (all 28 letters, shapes and sounds + practice), smart Review that brings words back at the right time, a Today tab on the leaderboard, and more words on the Naughty Lucky Wheel (18+ can be turned off in Profile)",
+  "apk": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.5/lughati.apk",
   "apkMB": 67,
-  "apkGithub": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.4/lughati.apk",
+  "apkGithub": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.5/lughati.apk",
   "date": "2026-12-13"
 }

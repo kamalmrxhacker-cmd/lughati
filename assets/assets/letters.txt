@@ -1,0 +1,29 @@
+# letter | Arabic name (spoken) | name | sound | example | meaning | joins next (1/0)
+ا | ألف | alif | a, or a long "aa" | أسد | lion | 0
+ب | باء | baa | b as in "bed" | بيت | house | 1
+ت | تاء | taa | t as in "tea" | تفاح | apples | 1
+ث | ثاء | thaa | th as in "think" (often t or s in Palestine) | ثلج | snow | 1
+ج | جيم | jeem | j, soft like "s" in "measure" in Palestine | جمل | camel | 1
+ح | حاء | Haa | a strong, breathy h from the throat | حليب | milk | 1
+خ | خاء | khaa | kh, like "ch" in Scottish "loch" | خبز | bread | 1
+د | دال | daal | d as in "door" | دجاج | chicken | 0
+ذ | ذال | dhaal | th as in "this" (often d or z in Palestine) | ذهب | gold | 0
+ر | راء | raa | a rolled r | رمان | pomegranate | 0
+ز | زاي | zaay | z as in "zoo" | زيتون | olives | 0
+س | سين | seen | s as in "sun" | سمك | fish | 1
+ش | شين | sheen | sh as in "shoe" | شمس | sun | 1
+ص | صاد | Saad | a heavy, deep s | صابون | soap | 1
+ض | ضاد | Daad | a heavy, deep d | ضفدع | frog | 1
+ط | طاء | Taa | a heavy, deep t | طاولة | table | 1
+ظ | ظاء | DHaa | a heavy th as in "this" (often z in Palestine) | ظرف | envelope | 1
+ع | عين | ayn | a deep sound from the middle of the throat | عين | eye | 1
+غ | غين | ghayn | gh, like a French r | غيمة | cloud | 1
+ف | فاء | faa | f as in "fish" | فراشة | butterfly | 1
+ق | قاف | qaaf | a deep k (in Palestinian cities often a stop, like "uh-oh") | قلم | pen | 1
+ك | كاف | kaaf | k as in "kite" | كتاب | book | 1
+ل | لام | laam | l as in "lemon" | ليمون | lemon | 1
+م | ميم | meem | m as in "moon" | مفتاح | key | 1
+ن | نون | noon | n as in "nose" | نار | fire | 1
+ه | هاء | haa | a light h as in "hat" | هدية | gift | 1
+و | واو | waaw | w, or a long "oo" | ورد | roses | 0
+ي | ياء | yaa | y, or a long "ee" | يد | hand | 1
