@@ -1,0 +1,280 @@
+# محادثات لولو الجاهزة.
+# ## id | المستوى (PAL أو A1…C2) | إيموجي | العنوان
+# L: لولو بتحكي (عربي) | الترجمة
+# A: جواب مقترح (عربي) | ترجمته | كلمات مقبولة مفصولة بفواصل (* = أي جواب)
+# R: رد لولو بعد الجواب (اختياري) | ترجمته
+
+## pal_hello | PAL | 👋 | Saying hi
+L: مرحبا! أنا لولو. شو اسمك؟ | Hi! I'm Lulu. What's your name?
+A: اسمي جون | My name is John | *
+R: أهلا وسهلا فيك! تشرّفنا | Welcome! Nice to meet you
+L: كيفك اليوم؟ | How are you today?
+A: منيح الحمد لله | Good, thank God | منيح, الحمد لله, تمام, مليح, كويس, بخير, ماشي, مبسوط, تعبان
+R: الحمد لله، دايماً يا رب | Thank God, always
+L: من وين إنت؟ | Where are you from?
+A: أنا من أمريكا | I'm from America | من, أنا
+R: يا هلا! بلد حلو | Welcome! A nice country
+L: شو بتشتغل؟ | What do you do for work?
+A: أنا طالب | I'm a student | طالب, طالبة, بشتغل, موظف, معلم, دكتور, مهندس, أنا
+R: الله يوفقك | Good luck to you
+L: يلا، بشوفك بعدين! | Okay, see you later!
+A: مع السلامة | Goodbye | مع السلامة, سلام, باي, الله معك, بشوفك
+R: الله يسلمك! | God keep you!
+
+## pal_market | PAL | 🥒 | At the vegetable market
+L: يا هلا! شو بدك اليوم؟ | Welcome! What do you want today?
+A: بدي كيلو بندورة | I want a kilo of tomatoes | بدي, بندورة, خيار, بطاطا, بصل, كيلو
+R: من عيوني | Gladly
+L: بدك إشي كمان؟ | Anything else?
+A: آه، بدي نص كيلو خيار | Yes, I want half a kilo of cucumbers | خيار, بصل, نص, كيلو, بدي, لا, بس, خلص
+R: تمام | Okay
+L: هيك كلّه عشرين شيكل | That's twenty shekels in total
+A: قديش؟ غالي! | How much? That's expensive! | غالي, قديش, نزّل, كتير, ماشي, تفضل, خذ
+R: ماشي، عشانك خمستعش شيكل | Fine, for you fifteen shekels
+L: تفضّل، هاي الأغراض | Here you go, here are the things
+A: شكراً، يعطيك العافية | Thanks, bless you | شكرا, يعطيك العافية, تسلم, مشكور
+R: الله يعافيك، صحتين! | God bless you, enjoy!
+
+## pal_taxi | PAL | 🚕 | In a shared taxi
+L: لوين رايح؟ | Where are you going?
+A: رايح على رام الله | I'm going to Ramallah | رام الله, نابلس, الخليل, بيت لحم, جنين, القدس, على, رايح
+R: اطلع، في محل | Get in, there's a seat
+L: قديش الأجرة؟ | What's the fare? (Lulu asks you)
+A: قديش الأجرة؟ | How much is the fare? | قديش, الأجرة, بقديش
+R: سبع شواكل | Seven shekels
+L: وين بدك تنزل؟ | Where do you want to get off?
+A: نزّلني عند الدوار | Drop me off at the roundabout | نزلني, عند, الدوار, هون, المجمع
+R: ماشي، على عيني | Okay, sure
+L: وصلنا! | We've arrived!
+A: شكراً، يعطيك العافية | Thanks, bless you | شكرا, يعطيك العافية, تسلم, مشكور
+R: الله يعافيك، مع السلامة | God bless you, goodbye
+
+## pal_cafe | PAL | ☕ | At the café
+L: أهلين! شو بتحب تشرب؟ | Hi! What would you like to drink?
+A: بدي قهوة | I want coffee | قهوة, شاي, عصير, مي, ميرمية, نعنع, بدي
+R: قهوة سادة ولا وسط؟ | Black coffee or with some sugar?
+L: سادة ولا وسط؟ | Black or medium sugar?
+A: وسط لو سمحت | Medium, please | سادة, وسط, حلوة, سكر
+R: من عيوني | Gladly
+L: بدك تاكل إشي؟ | Do you want to eat something?
+A: آه، بدي كنافة | Yes, I want knafeh | كنافة, منقوشة, زعتر, فلافل, لا, شكرا, بدي
+R: الكنافة عنّا بتجنن! | Our knafeh is amazing!
+L: تفضّل، صحتين | Here you go, enjoy
+A: الله يسلم إيديك | Bless your hands | يسلم, تسلم, شكرا, إيديك
+R: على قلبك! | Enjoy!
+
+## pal_family | PAL | 👨‍👩‍👧 | Talking about family
+L: عندك إخوة؟ | Do you have siblings?
+A: آه، عندي أخ وأخت | Yes, I have a brother and a sister | عندي, أخ, أخت, إخوة, لا, ما عندي, وحيد
+R: الله يخليلك ياهم | God keep them for you
+L: إمك وأبوك وين ساكنين؟ | Where do your mom and dad live?
+A: ساكنين بلندن | They live in London | ساكنين, ساكن, في, ب
+R: حلو! | Nice!
+L: إنت متجوز؟ | Are you married?
+A: لأ، أنا عازب | No, I'm single | متجوز, متجوزة, عازب, عزباء, لا, لأ, آه, مخطوب
+R: الله يسعدك | God make you happy
+L: عيلتك كبيرة ولا صغيرة؟ | Is your family big or small?
+A: عيلتي كبيرة | My family is big | كبيرة, صغيرة, كبير, صغير
+R: العيلة أحلى إشي | Family is the best thing
+
+## pal_feel | PAL | 😊 | How do you feel?
+L: شو مالك؟ شكلك تعبان | What's wrong? You look tired
+A: آه، أنا تعبان شوي | Yes, I'm a bit tired | تعبان, تعبانة, منيح, نعسان, زهقان, مريض, لا
+R: سلامتك! | Get well soon!
+L: نمت منيح امبارح؟ | Did you sleep well yesterday?
+A: لأ، ما نمت منيح | No, I didn't sleep well | نمت, ما نمت, منيح, لا, آه, شوي
+R: لازم ترتاح | You need to rest
+L: بدك نشرب شاي؟ | Do you want us to have tea?
+A: آه، يلا | Yes, let's go | آه, يلا, ماشي, أكيد, بدي, لا
+R: يلا، أنا بعمله | Let's go, I'll make it
+L: هلّق أحسن؟ | Better now?
+A: آه، أحسن بكتير، شكراً | Yes, much better, thanks | أحسن, منيح, الحمد لله, شكرا, تمام
+R: الحمد لله! | Thank God!
+
+## pal_weekend | PAL | 🌳 | Weekend plans
+L: شو بدك تعمل يوم الجمعة؟ | What do you want to do on Friday?
+A: بدي أروح عالبحر | I want to go to the beach | بدي, أروح, البحر, أنام, أزور, أطلع, البلد
+R: فكرة حلوة! | Nice idea!
+L: مع مين رايح؟ | Who are you going with?
+A: مع صحابي | With my friends | مع, صحابي, أهلي, عيلتي, لحالي, أصحابي
+R: ما شاء الله | How nice
+L: بتحب تيجي معنا على العزومة؟ | Would you like to come with us to the dinner party?
+A: أكيد، بحب | Sure, I'd love to | أكيد, بحب, آه, ماشي, لا, مشغول
+R: يا أهلا فيك! | You're very welcome!
+
+## a1_hello | A1 | 👋 | First meeting
+L: مرحباً! اسمي لولو. ما اسمك؟ | Hello! My name is Lulu. What's your name?
+A: اسمي سارة | My name is Sarah | *
+R: تشرّفنا! | Nice to meet you!
+L: كيف حالك؟ | How are you?
+A: بخير، شكراً | Fine, thank you | بخير, الحمد لله, جيد, شكرا, منيح, تمام
+R: الحمد لله | Thank God
+L: من أين أنت؟ | Where are you from?
+A: أنا من كندا | I'm from Canada | من, أنا
+R: أهلاً وسهلاً | Welcome
+L: كم عمرك؟ | How old are you?
+A: عمري عشرون سنة | I'm twenty years old | عمري, سنة, سنه
+R: رائع! | Great!
+
+## a1_numbers | A1 | 🔢 | Numbers and things
+L: كم أخاً عندك؟ | How many brothers do you have?
+A: عندي أخ واحد | I have one brother | واحد, اثنان, اثنين, ثلاثة, عندي, ليس, لا
+R: جميل | Nice
+L: ما لون سيارتك؟ | What color is your car?
+A: سيارتي حمراء | My car is red | أحمر, حمراء, أزرق, زرقاء, أبيض, بيضاء, أسود, سوداء, ليس عندي
+R: لون جميل | A nice color
+L: ما رقم هاتفك؟ | What's your phone number? (just say any numbers)
+A: صفر خمسة تسعة | zero five nine | *
+R: شكراً | Thanks
+
+## a1_food | A1 | 🍎 | Food I like
+L: ماذا تحب أن تأكل؟ | What do you like to eat?
+A: أحب الخبز والجبن | I like bread and cheese | أحب, خبز, جبن, أرز, دجاج, سمك, تفاح, فلافل, حمص
+R: لذيذ! | Delicious!
+L: هل تشرب القهوة؟ | Do you drink coffee?
+A: نعم، أشرب القهوة | Yes, I drink coffee | نعم, لا, أشرب, قهوة, شاي
+R: وأنا أيضاً | Me too
+L: هل أنت جائع الآن؟ | Are you hungry now?
+A: نعم، أنا جائع | Yes, I'm hungry | جائع, جوعان, نعم, لا, شبعان
+R: هيا نأكل! | Let's eat!
+
+## a2_shop | A2 | 🛍️ | At the shop
+L: مرحباً، كيف أساعدك؟ | Hello, how can I help you?
+A: أريد قميصاً أزرق | I want a blue shirt | أريد, قميص, قميصا, فستان, حذاء, بنطال
+R: لدينا ألوان كثيرة | We have many colors
+L: ما مقاسك؟ | What's your size?
+A: مقاسي متوسط | My size is medium | مقاس, متوسط, كبير, صغير, مقاسي
+R: تفضّل، جرّبه | Here, try it on
+L: هل أعجبك؟ | Did you like it?
+A: نعم، كم سعره؟ | Yes, how much is it? | نعم, كم, سعره, سعر, أعجبني, لا
+R: سعره مئة شيكل | It's one hundred shekels
+L: هل تدفع نقداً أم بالبطاقة؟ | Will you pay cash or by card?
+A: بالبطاقة من فضلك | By card, please | بطاقة, بالبطاقة, نقدا, نقداً, كاش
+R: شكراً لك، مع السلامة | Thank you, goodbye
+
+## a2_day | A2 | ⏰ | My daily routine
+L: متى تستيقظ في الصباح؟ | When do you wake up in the morning?
+A: أستيقظ في الساعة السابعة | I wake up at seven o'clock | أستيقظ, الساعة, السابعة, السادسة, الثامنة, صباحا
+R: مبكر! | Early!
+L: ماذا تفعل بعد الفطور؟ | What do you do after breakfast?
+A: أذهب إلى العمل | I go to work | أذهب, العمل, الجامعة, المدرسة, أدرس, أعمل
+R: جيد | Good
+L: متى ترجع إلى البيت؟ | When do you come back home?
+A: أرجع في المساء | I come back in the evening | أرجع, المساء, الساعة, الظهر, مساء
+R: وماذا تفعل في المساء؟ | And what do you do in the evening?
+L: ماذا تفعل في المساء؟ | What do you do in the evening?
+A: أشاهد التلفاز وأقرأ | I watch TV and read | أشاهد, أقرأ, أطبخ, أنام, أتمشى, أدرس, ألعب
+R: يوم جميل! | A nice day!
+
+## a2_directions | A2 | 🧭 | Asking the way
+L: هل تحتاج مساعدة؟ | Do you need help?
+A: نعم، أين المستشفى؟ | Yes, where is the hospital? | أين, المستشفى, البنك, الصيدلية, المسجد, المدرسة, نعم
+R: المستشفى قريب | The hospital is close
+L: اذهب مستقيماً ثم يميناً. هل فهمت؟ | Go straight then right. Did you understand?
+A: نعم، فهمت. شكراً | Yes, I understood. Thanks | فهمت, نعم, شكرا, لا, أعد
+R: على الرحب والسعة | You're welcome
+L: هل تريد تاكسي؟ | Do you want a taxi?
+A: لا، سأمشي | No, I'll walk | لا, سأمشي, أمشي, نعم, تاكسي
+R: المشي صحي! | Walking is healthy!
+
+## b1_travel | B1 | ✈️ | Talking about travel
+L: هل سافرت إلى بلد عربي من قبل؟ | Have you traveled to an Arab country before?
+A: نعم، سافرت إلى الأردن | Yes, I traveled to Jordan | سافرت, نعم, لا, لم أسافر, الأردن, فلسطين, مصر, المغرب
+R: رائع! كيف كانت الرحلة؟ | Great! How was the trip?
+L: كيف كانت الرحلة؟ | How was the trip?
+A: كانت جميلة جداً | It was very beautiful | جميلة, رائعة, ممتعة, جيدة, صعبة, كانت
+R: يسعدني ذلك | I'm glad
+L: ما أكثر شيء أعجبك هناك؟ | What did you like the most there?
+A: أعجبني الطعام والناس | I liked the food and the people | أعجبني, الطعام, الأكل, الناس, البحر, المدينة
+R: الناس هناك كرماء | The people there are generous
+L: إلى أين تريد أن تسافر في المستقبل؟ | Where do you want to travel in the future?
+A: أريد أن أسافر إلى فلسطين | I want to travel to Palestine | أريد, أسافر, فلسطين, القدس, مصر, لبنان
+R: أتمنى لك رحلة سعيدة | I wish you a happy trip
+
+## b1_learning | B1 | 📚 | Why I learn Arabic
+L: لماذا تتعلم اللغة العربية؟ | Why do you learn Arabic?
+A: لأنني أحب الثقافة العربية | Because I love Arab culture | لأن, لأنني, أحب, الثقافة, العمل, أصدقائي, زوجتي, زوجي
+R: هذا سبب جميل | That's a nice reason
+L: ما أصعب شيء في العربية؟ | What's the hardest thing in Arabic?
+A: القواعد صعبة | Grammar is hard | القواعد, النطق, الحروف, الكتابة, صعبة, صعب
+R: مع التمرين يصبح أسهل | With practice it gets easier
+L: كم ساعة تدرس كل يوم؟ | How many hours do you study each day?
+A: أدرس ساعة كل يوم | I study an hour every day | ساعة, ساعتين, دقيقة, أدرس, كل يوم
+R: ممتاز، استمر! | Excellent, keep going!
+
+## b1_doctor | B1 | 🩺 | At the doctor
+L: ما المشكلة؟ بماذا تشعر؟ | What's the problem? How do you feel?
+A: عندي صداع وحرارة | I have a headache and a fever | صداع, حرارة, سعال, ألم, بطني, رأسي, أشعر, عندي
+R: منذ متى؟ | Since when?
+L: منذ متى تشعر بهذا؟ | Since when do you feel this?
+A: منذ يومين | For two days | منذ, يوم, يومين, أسبوع, أمس
+R: سأكتب لك دواء | I'll write you a prescription
+L: هل عندك حساسية من أي دواء؟ | Are you allergic to any medicine?
+A: لا، ليس عندي حساسية | No, I'm not allergic | لا, ليس, نعم, حساسية
+R: خذ حبة بعد الأكل، وسلامتك | Take one pill after eating, and get well
+
+## b2_work | B2 | 💼 | A job interview
+L: حدّثني عن نفسك | Tell me about yourself
+A: أنا مهندس وعندي خبرة خمس سنوات | I'm an engineer with five years of experience | أنا, خبرة, سنوات, أعمل, درست, مهندس, معلم, مبرمج
+R: هذا ممتاز | That's excellent
+L: لماذا تريد هذه الوظيفة؟ | Why do you want this job?
+A: لأنها تناسب خبرتي وأحب هذا المجال | Because it fits my experience and I love this field | لأن, لأنها, أحب, خبرتي, المجال, أتعلم, أطور
+R: إجابة جيدة | Good answer
+L: ما نقاط قوتك؟ | What are your strengths?
+A: أنا منظم وأعمل جيداً مع الفريق | I'm organized and work well with a team | منظم, الفريق, صبور, مجتهد, دقيق, أتعلم
+R: سنتصل بك قريباً | We'll call you soon
+
+## b2_city | B2 | 🏙️ | City or village?
+L: هل تفضّل العيش في المدينة أم في القرية؟ | Do you prefer living in the city or the village?
+A: أفضّل القرية لأنها هادئة | I prefer the village because it's quiet | أفضل, المدينة, القرية, لأن, هادئة, مزدحمة
+R: وجهة نظر مثيرة | An interesting point of view
+L: ما سلبيات المدينة برأيك؟ | What are the downsides of the city in your opinion?
+A: الزحمة والتلوث | Traffic and pollution | الزحمة, التلوث, الضجيج, الغلاء, غالية, مزدحمة
+R: صحيح تماماً | Absolutely right
+L: وما إيجابياتها؟ | And its upsides?
+A: فيها فرص عمل كثيرة | It has a lot of job opportunities | فرص, العمل, الجامعات, المستشفيات, الخدمات, المواصلات
+R: أتفق معك | I agree with you
+
+## c1_news | C1 | 📰 | Discussing the news
+L: هل تتابع الأخبار يومياً؟ | Do you follow the news daily?
+A: نعم، أتابعها على الإنترنت | Yes, I follow it online | أتابع, نعم, لا, الإنترنت, التلفاز, الجريدة, أحيانا
+R: وما رأيك بالإعلام اليوم؟ | And what do you think of the media today?
+L: ما رأيك بوسائل التواصل الاجتماعي؟ | What do you think of social media?
+A: لها إيجابيات وسلبيات | It has pros and cons | إيجابيات, سلبيات, مفيدة, خطيرة, رأيي, أعتقد
+R: كلام منطقي | Makes sense
+L: كيف نميّز الأخبار الكاذبة؟ | How do we tell fake news apart?
+A: نتحقق من المصدر | We check the source | المصدر, نتحقق, نقارن, مصادر, موثوقة
+R: بالضبط، المصدر أهم شيء | Exactly, the source matters most
+
+## c1_environment | C1 | 🌍 | The environment
+L: ما أكبر مشكلة بيئية برأيك؟ | What's the biggest environmental problem in your opinion?
+A: التغير المناخي | Climate change | التغير المناخي, المناخ, التلوث, المياه, البلاستيك, الحرارة
+R: مشكلة خطيرة فعلاً | A really serious problem
+L: ماذا يستطيع الفرد أن يفعل؟ | What can an individual do?
+A: أن يقلل استخدام البلاستيك | Reduce the use of plastic | يقلل, البلاستيك, يوفر, الماء, الكهرباء, يزرع, المواصلات
+R: خطوات صغيرة لكنها مهمة | Small but important steps
+L: هل الحكومات تقوم بما يكفي؟ | Are governments doing enough?
+A: لا أعتقد ذلك | I don't think so | أعتقد, لا, نعم, يكفي, تقوم, يجب
+R: نقاش مهم | An important discussion
+
+## c2_proverbs | C2 | 🪶 | Proverbs and expressions
+L: هل تعرف معنى "الصبر مفتاح الفرج"؟ | Do you know what "patience is the key to relief" means?
+A: يعني أن الصبر يؤدي إلى حل المشاكل | It means patience leads to solving problems | الصبر, يعني, الحل, الفرج, المشاكل, نعم, لا
+R: أحسنت! | Well done!
+L: وماذا عن "اللي ما بيعرف الصقر بيشويه"؟ | And what about "whoever doesn't know the falcon grills it"?
+A: يعني أن من لا يعرف قيمة الشيء يضيّعه | It means whoever doesn't know a thing's value wastes it | يعني, قيمة, يعرف, يضيع, الشيء
+R: تفسير دقيق | A precise explanation
+L: أعطني مثلاً من لغتك | Give me a proverb from your language
+A: * | (any proverb) | *
+R: جميل! كل لغة فيها حكمة | Beautiful! Every language has wisdom
+
+## c2_debate | C2 | ⚖️ | A short debate
+L: هل يجب أن يكون التعليم الجامعي مجانياً؟ | Should university education be free?
+A: نعم، لأن التعليم حق للجميع | Yes, because education is a right for everyone | نعم, لا, لأن, حق, الجميع, التعليم, التكلفة
+R: حجة قوية | A strong argument
+L: لكن من سيدفع التكاليف؟ | But who will pay the costs?
+A: الدولة من الضرائب | The state, from taxes | الدولة, الضرائب, الحكومة, الشركات, الطلاب
+R: هذا يحتاج إلى تخطيط دقيق | That needs careful planning
+L: لنختم: ما خلاصة رأيك؟ | Let's wrap up: what's your conclusion?
+A: التعليم استثمار في المستقبل | Education is an investment in the future | التعليم, استثمار, المستقبل, أعتقد, رأيي, الخلاصة
+R: نقاش رائع، شكراً لك | A great debate, thank you

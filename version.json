@@ -1,10 +1,10 @@
 {
-  "version": "1.0.2",
-  "build": 3,
+  "version": "1.0.3",
+  "build": 4,
   "minBuild": 0,
-  "notes": "Voices play faster: no more waiting when you tap a word",
-  "apk": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.2/lughati.apk",
-  "apkMB": 65,
-  "apkGithub": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.2/lughati.apk",
+  "notes": "New: Talk with Lulu (voice conversations + free talk), daily champion wheel, reading/writing/speaking practice, level jump buttons, Lesson by topic, smarter translator, daily reminder, thousands of new Palestinian words, natural voice for every word",
+  "apk": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.3/lughati.apk",
+  "apkMB": 67,
+  "apkGithub": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.3/lughati.apk",
   "date": "2026-12-13"
 }
