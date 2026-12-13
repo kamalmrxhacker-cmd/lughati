@@ -1,10 +1,10 @@
 {
-  "version": "1.0.1",
-  "build": 2,
+  "version": "1.0.2",
+  "build": 3,
   "minBuild": 0,
-  "notes": "First version of Lughati",
-  "apk": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.1/lughati.apk",
+  "notes": "Voices play faster: no more waiting when you tap a word",
+  "apk": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.2/lughati.apk",
   "apkMB": 65,
-  "apkGithub": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.1/lughati.apk",
+  "apkGithub": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.2/lughati.apk",
   "date": "2026-12-13"
 }
