@@ -1,10 +1,10 @@
 {
-  "version": "1.0.6",
-  "build": 7,
+  "version": "1.0.7",
+  "build": 8,
   "minBuild": 0,
-  "notes": "New: weekly leagues (Bronze to Diamond) with red gem prizes, a gem shop (streak freeze, double XP, wheel spin, keep going), alerts when someone passes you, and a leaderboard fix",
-  "apk": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.6/lughati.apk",
+  "notes": "Faster: the app and voices now load from GitHub first. Fixed the 'Open in your browser' button",
+  "apk": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.7/lughati.apk",
   "apkMB": 68,
-  "apkGithub": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.6/lughati.apk",
+  "apkGithub": "https://github.com/kamalmrxhacker-cmd/lughati/releases/download/v1.0.7/lughati.apk",
   "date": "2026-12-14"
 }
