@@ -26829,10 +26829,10 @@ break
 case 5:if(a==null){s=1
 break}l=A.em(a.h(0,"build"))
 f=l==null?null:B.m.ck(l)
-if((f==null?0:f)<=9||a1.e==null){s=1
+if((f==null?0:f)<=10||a1.e==null){s=1
 break}l=A.em(a.h(0,"minBuild"))
 l=l==null?null:B.m.ck(l)
-e=9<(l==null?0:l)
+e=10<(l==null?0:l)
 l=A.az(a.h(0,"notes"))
 d=l==null?null:B.f.aN(l)
 if(d==null)d=""
