@@ -25979,7 +25979,8 @@ blT:function blT(a,b){this.a=a
 this.b=b},
 blU:function blU(a,b){this.a=a
 this.b=b},
-blV:function blV(a){this.a=a},
+blV:function blV(a,b){this.a=a
+this.b=b},
 blR:function blR(a,b,c){this.a=a
 this.b=b
 this.c=c},
@@ -26828,10 +26829,10 @@ break
 case 5:if(a==null){s=1
 break}l=A.em(a.h(0,"build"))
 f=l==null?null:B.m.ck(l)
-if((f==null?0:f)<=8||a1.e==null){s=1
+if((f==null?0:f)<=9||a1.e==null){s=1
 break}l=A.em(a.h(0,"minBuild"))
 l=l==null?null:B.m.ck(l)
-e=8<(l==null?0:l)
+e=9<(l==null?0:l)
 l=A.az(a.h(0,"notes"))
 d=l==null?null:B.f.aN(l)
 if(d==null)d=""
@@ -101629,7 +101630,7 @@ q=A.f([],r)
 if(!n)q.push(A.a0("Last week you finished #"+o.c+" of "+o.d+" in the "+B.fx[o.a].a+" League.",p,p,p,p,B.aG,p))
 if(n)q.push(B.ckn)
 o=o.e
-if(o>0)B.c.K(q,A.f([B.fV,A.bh(A.f([B.Wa,A.a0(" +"+o,p,p,p,B.cix,p,p)],r),B.I,B.e9,B.H,0),B.cjZ],r))
+if(o>0)B.c.K(q,A.f([B.fV,A.bh(A.f([B.Wa,A.a0(" +"+o,p,p,p,B.cix,p,p)],r),B.I,B.e9,B.H,0),B.ck_],r))
 o=A.bx(q,B.I,p,B.D,B.aT)
 return A.a5w(A.f([A.ha(B.ckv,p,p,new A.boq(a),p,p)],r),o,s)},
 $S:75}
@@ -102083,7 +102084,7 @@ r=A.a0(a.c,h,h,h,A.dg(h,h,q?B.t:B.aC,h,h,h,h,h,h,h,h,14,h,h,h,h,h,!0,h,h,h,h,h,h
 k=f.length
 j=t.p
 k=A.f([A.c1(A.bx(A.f([g,s,r,B.dm,A.a0(""+p+"/"+k+" units done",h,h,h,A.dg(h,h,q?B.t:B.aC,h,h,h,h,h,h,h,h,h,h,h,B.b5,h,h,!0,h,h,h,h,h,h,h,h),h,h)],j),B.aW,h,B.D,B.H),1)],j)
-if(!q)k.push(A.bxp(B.bRK,B.cjT,new A.bcJ(this,a),A.brh(B.t,h,B.aq,h,h,h,h,h)))
+if(!q)k.push(A.bxp(B.bRK,B.cjU,new A.bcJ(this,a),A.brh(B.t,h,B.aq,h,h,h,h,h)))
 g=A.f([B.nq,A.bJ(h,A.bh(k,B.I,B.D,B.H,0),B.K,h,h,new A.bd(n,h,h,m,l,h,B.a0),h,h,h,B.vK,h,h,h),B.ei],j)
 for(i=0;i<f.length;++i)g.push(this.ap0(f[i],i,a,q))
 return A.bx(g,B.b4,o,B.D,B.H)},
@@ -102889,7 +102890,7 @@ $1(a){return!a.as},
 $S:570}
 A.bde.prototype={
 $1(a){var s=null
-return A.a5w(A.f([A.ha(B.cjl,s,s,new A.bdc(a),s,s),A.ha(B.NS,s,s,new A.bdd(a),s,s)],t.p),B.cjJ,B.cjt)},
+return A.a5w(A.f([A.ha(B.cjl,s,s,new A.bdc(a),s,s),A.ha(B.NS,s,s,new A.bdd(a),s,s)],t.p),B.cjK,B.cjt)},
 $S:75}
 A.bdc.prototype={
 $0(){A.c8(this.a,!1).fs(!1)
@@ -103300,7 +103301,7 @@ $S:1}
 A.be5.prototype={
 $1(a){var s=null,r=this.a,q=r.f,p=A.a0(q===10?"Perfect! \ud83c\udf89":"Well done!",s,s,s,s,s,s)
 q=A.a0(""+q+" / 10 correct \xb7 +"+this.b+" XP",s,s,s,s,s,s)
-return A.a5w(A.f([A.ha(B.cjX,s,s,new A.be4(r),s,s)],t.p),q,p)},
+return A.a5w(A.f([A.ha(B.cjZ,s,s,new A.be4(r),s,s)],t.p),q,p)},
 $S:75}
 A.be4.prototype={
 $0(){var s=this.a,r=s.c
@@ -103342,7 +103343,7 @@ for(s=0;s<6;++s){r=B.c1s[s]
 p.push(new A.Vp(r.b,this.e===r.c,q,new A.bfo(this,r),19,q))}return A.hK(p,q,B.cmn,B.e4,q,!1)},
 ajp(){var s,r,q=null,p=A.f([this.KJ("How much time do you want to study each day?"),B.dl],t.p)
 for(s=0;s<4;++s){r=B.bYw[s]
-p.push(new A.Vp(""+r.a+" min a day \xb7 "+r.c,this.f===r.b,q,new A.bfj(this,r),19,q))}p.push(B.c8e)
+p.push(new A.Vp(""+r.a+" min a day \xb7 "+r.c,this.f===r.b,q,new A.bfj(this,r),19,q))}p.push(B.c8f)
 return A.hK(p,q,B.cmo,B.e4,q,!1)},
 aq8(){var s=this
 return A.hK(A.f([s.KJ("Where do you want to start?"),B.dl,s.Xn(B.wz,"Test my level","A short test (20 questions, about 5 minutes). You get a score out of 100 and a level from A1 to C2.",new A.bfl(s)),B.bM,s.Xn(B.bQP,"I'm a complete beginner","Start at level A1.",new A.bfm())],t.p),null,B.cmp,B.e4,null,!1)},
@@ -103508,7 +103509,7 @@ return A.c3c(!0,s.a,r>=5,r,B.m.b1(r/6*100),6)},
 $S:254}
 A.bkF.prototype={
 $1(a){var s=null
-return A.a5w(A.f([A.ha(B.ck6,s,s,new A.bkD(a),s,s),A.ha(B.NS,s,s,new A.bkE(a),s,s)],t.p),B.cjp,B.cjP)},
+return A.a5w(A.f([A.ha(B.ck6,s,s,new A.bkD(a),s,s),A.ha(B.NS,s,s,new A.bkE(a),s,s)],t.p),B.cjp,B.cjQ)},
 $S:75}
 A.bkD.prototype={
 $0(){A.c8(this.a,!1).fs(!1)
@@ -103658,7 +103659,7 @@ return new A.Tu(new A.aYj(s,b),null)},
 $S:587}
 A.aYj.prototype={
 $2(a,b){var s=this.a
-return A.c3O(B.aF,new A.aYf(s,this.b,b),B.cjM,B.cjO,B.cjH,s.a)},
+return A.c3O(B.aF,new A.aYf(s,this.b,b),B.cjN,B.cjP,B.cjI,s.a)},
 $S:588}
 A.aYf.prototype={
 $1(a){this.b.b.n8("Bool","wheel_18",a)
@@ -103733,7 +103734,7 @@ q=B.m.bX(this.d,0.8,1.2)
 p=this.d
 if(p<0.95)p="Slower"
 else p=p>1.05?"Faster":"Normal"
-return A.NY(!0,new A.aN(B.Va,A.bx(A.f([B.ck7,B.jV,B.ckI,B.bM,m,B.dR,A.bh(A.f([B.bRI,B.ib,B.cjW,A.c1(new A.abF(q,new A.bmn(this),new A.bmo(),0.8,1.2,4,p,o),1)],n),B.I,B.D,B.H,0)],n),B.b4,o,B.D,B.aT),o),!1,B.aF,!0)}}
+return A.NY(!0,new A.aN(B.Va,A.bx(A.f([B.ck7,B.jV,B.ckI,B.bM,m,B.dR,A.bh(A.f([B.bRI,B.ib,B.cjX,A.c1(new A.abF(q,new A.bmn(this),new A.bmo(),0.8,1.2,4,p,o),1)],n),B.I,B.D,B.H,0)],n),B.b4,o,B.D,B.aT),o),!1,B.aF,!0)}}
 A.bmm.prototype={
 $0(){return A.cx(B.f.e5(this.a,A.al("^[^\u0600-\u06ff]*:\\s*",!0,!1),""),"ar")},
 $S:1}
@@ -103830,7 +103831,7 @@ break A}if(B.f8===r){s=$.b0().c
 break A}s=null}return s},
 M(a){var s,r,q,p,o,n,m,l,k=this,j=null,i=t.p,h=A.f([B.ckA,B.dR,B.Oa],i),g=k.f
 if(g!=null){s=A.bP(16)
-h.push(A.bJ(j,A.bh(A.f([B.cjL,B.dk,A.c1(A.bx(A.f([B.ckK,A.a0(g.b+" \xb7 "+g.e+" XP",j,j,j,B.t_,j,j),B.cjK],i),B.aW,j,B.D,B.H),1)],i),B.I,B.D,B.H,0),B.K,j,j,new A.bd(j,j,j,s,j,B.bT2,B.a0),j,j,B.UZ,B.eA,j,j,j))}h.push(B.jV)
+h.push(A.bJ(j,A.bh(A.f([B.cjM,B.dk,A.c1(A.bx(A.f([B.ckK,A.a0(g.b+" \xb7 "+g.e+" XP",j,j,j,B.t_,j,j),B.cjL],i),B.aW,j,B.D,B.H),1)],i),B.I,B.D,B.H,0),B.K,j,j,new A.bd(j,j,j,s,j,B.bT2,B.a0),j,j,B.UZ,B.eA,j,j,j))}h.push(B.jV)
 switch(k.d.a){case 0:g=Date.now()
 s=8-A.bs5(new A.c4(Date.now(),0,!1))===1?"":"s"
 s="Weekly league: top 3 move up and win red gems. Ends in "+(8-A.bs5(new A.c4(g,0,!1)))+" day"+s+"."
@@ -104019,7 +104020,7 @@ M(a){var s,r,q,p,o,n,m,l=this,k=null,j=$.bsx,i=A.Z(j).i("an<1>"),h=A.X(new A.an(
 j=A.X5(k,k,k,k,k,k,k,k,B.cjy,k)
 i=A.bP(16)
 s=t.p
-i=A.bh(A.f([B.c4t,B.eh,A.c1(A.bJ(k,B.cjV,B.K,k,k,new A.bd(B.ST,k,A.fe(B.Th,2),i,k,k,B.a0),k,k,k,B.eA,k,k,k),1)],s),B.I,B.D,B.H,0)
+i=A.bh(A.f([B.c4t,B.eh,A.c1(A.bJ(k,B.cjW,B.K,k,k,new A.bd(B.ST,k,A.fe(B.Th,2),i,k,k,B.a0),k,k,k,B.eA,k,k,k),1)],s),B.I,B.D,B.H,0)
 r=A.f([],s)
 for(q=A.f([B.iB],t.Ah),B.c.K(q,B.dd),p=q.length,o=0;o<q.length;q.length===p||(0,A.B)(q),++o){n=q[o]
 m=n.a
@@ -104591,7 +104592,7 @@ f=g==null
 if(f||B.f.m(g.c,"not found")){n=A.ccl(c,o.e,o.f)
 if(n!=null&&A.dy(n)!==A.dy(c))o.O(new A.blT(o,n))}if(f){if(o.y!=null){o.O(new A.blU(o,c))
 s=1
-break}o.O(new A.blV(o))
+break}o.O(new A.blV(o,c))
 s=1
 break}f=o.f
 e=!0
@@ -104666,7 +104667,7 @@ m=m==="ar"||m==="pal"||m==="he"?B.a6:B.y
 m=A.a0(f.a,d,d,d,d,d,m)
 j=e.Q
 j=j==="ar"||j==="pal"||j==="he"?B.a6:B.y
-r.push(A.Xm(A.SQ(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,new A.blQ(f),!1,d,d,d,d,A.a0(f.b,d,d,d,d,d,j),d,m,A.id(d,d,B.fv,d,d,new A.blI(e,f),d,d,d),d),d,d))}B.c.K(p,r)}B.c.K(q,p)}q.push(B.c8f)
+r.push(A.Xm(A.SQ(!1,d,d,d,!0,d,d,d,!0,d,d,d,d,d,d,new A.blQ(f),!1,d,d,d,d,A.a0(f.b,d,d,d,d,d,j),d,m,A.id(d,d,B.fv,d,d,new A.blI(e,f),d,d,d),d),d,d))}B.c.K(p,r)}B.c.K(q,p)}q.push(B.c8e)
 return A.hK(q,d,d,B.fp,d,!1)},
 WO(a,b){var s,r,q,p=null,o=A.f([],t.FG)
 for(s=B.c4N.geM(),s=s.ga6(s),r=t.b7;s.t();){q=s.gP()
@@ -104685,7 +104686,7 @@ s.x=null
 s.w='No translation found for "'+this.b+'".'},
 $S:1}
 A.blV.prototype={
-$0(){return this.a.w="The built-in dictionary only knows single words from the lessons. Translating any text needs a Claude API key (see README)."},
+$0(){return this.a.w="Couldn't translate \""+this.b+'" yet. Try shorter phrases or single words.'},
 $S:1}
 A.blR.prototype={
 $1(a){var s,r,q,p,o,n,m,l,k,j,i
@@ -104942,7 +104943,7 @@ return A.aRB(s,s,s,s,s,s,s,s,!0,new A.h8(4,A.bP(16),B.iu),s,s,s,s,s,B.iM,!0,s,s,
 Um(a,b){return this.Un(a,b,null)},
 M(a){var s,r,q=this,p=null,o=$.Oh().a,n=A.X5(p,B.t,p,0,p,0,p,p,p,p),m=A.a0(q.gnS()?"Create your account":"Welcome back",p,p,p,B.k2,p,p),l=t.p
 m=A.f([m,B.jV,A.a0(q.gnS()?"So we can save your progress, level and XP.":"Log in and pick up where you left off.",p,p,p,B.t5,p,p)],l)
-if(!o)m.push(A.bJ(p,B.ck_,B.K,p,p,new A.bd(B.SA,p,p,A.bP(14),p,p,B.a0),p,p,B.UR,B.eA,p,p,p))
+if(!o)m.push(A.bJ(p,B.cjG,B.K,p,p,new A.bd(B.SA,p,p,A.bP(14),p,p,B.a0),p,p,B.UR,B.eA,p,p,p))
 m.push(B.dl)
 if(q.gnS())B.c.K(m,A.f([A.a2Y(B.cZ,!1,q.e,q.Um("Name",B.wt),p,p,1,p,!1,p,p,!1,p,p,p,B.rW),B.bM],l))
 s=o?B.rW:B.rV
@@ -104955,7 +104956,7 @@ m.push(B.nq)
 if(q.x)l="\u2026"
 else l=q.gnS()?"Create account":"Log in"
 m.push(A.hp(l,B.ay,p,q.x?p:q.gatX(),!1,B.hj,B.ar,B.t))
-if(!q.gnS()&&o)m.push(A.ha(B.cjQ,p,p,q.gaiv(),p,p))
+if(!q.gnS()&&o)m.push(A.ha(B.cjR,p,p,q.gaiv(),p,p))
 m.push(B.dR)
 m.push(A.ha(A.a0(q.gnS()?"Have an account? Log in":"No account? Create one",p,p,p,B.NJ,p,p),p,p,new A.b7o(q),p,p))
 return A.PC(n,B.t,A.NY(!0,A.hK(m,p,p,B.vM,p,!1),!1,B.aF,!0),p)}}
@@ -130658,8 +130659,8 @@ B.S1=new A.Om(B.aj,null,null,B.c4o,null)
 B.uB=new A.Om(B.aj,null,null,B.uC,null)
 B.aC=new A.C(1,0.4666666666666667,0.4666666666666667,0.4666666666666667,B.w)
 B.c3=new A.p(!0,B.aC,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.cjR=new A.aL("Tap to hear it again",null,B.c3,null,null,null,null,null,null)
-B.S2=new A.Om(B.aj,null,null,B.cjR,null)
+B.cjS=new A.aL("Tap to hear it again",null,B.c3,null,null,null,null,null,null)
+B.S2=new A.Om(B.aj,null,null,B.cjS,null)
 B.ckq=new A.aL("No audio: read it yourself",null,B.c3,null,null,null,null,null,null)
 B.S3=new A.Om(B.aj,null,null,B.ckq,null)
 B.S4=new A.a6k(null,null,null,null,null,null,null,null,null,null)
@@ -131209,8 +131210,8 @@ B.pX=new A.XO(!1,!1,!1,!0)
 B.vX=new A.XP(!1,!1,!1,!1)
 B.vY=new A.XP(!1,!1,!1,!0)
 B.dC=new A.an9(0,"tight")
-B.cjU=new A.aL("Review",null,B.NK,null,null,null,null,null,null)
-B.VR=new A.Pk(1,B.dC,B.cjU,null)
+B.cjV=new A.aL("Review",null,B.NK,null,null,null,null,null,null)
+B.VR=new A.Pk(1,B.dC,B.cjV,null)
 B.VT=new A.a7G(null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.lb=new A.St(!1,!1,!1,!1)
 B.lc=new A.St(!1,!1,!1,!0)
@@ -139787,8 +139788,8 @@ B.A7=s(["dom.","luns","mar.","m\xe9r.","xov.","ven.","s\xe1b."],t.s)
 B.A8=s(["zondag","maandag","dinsdag","woensdag","donderdag","vrijdag","zaterdag"],t.s)
 B.ckh=new A.aL("10 XP",null,null,null,null,null,null,null,null)
 B.Ub=new A.ia(10,B.ckh,B.cQ,null,t.kZ)
-B.cjN=new A.aL("20 XP",null,null,null,null,null,null,null,null)
-B.Uc=new A.ia(20,B.cjN,B.cQ,null,t.kZ)
+B.cjO=new A.aL("20 XP",null,null,null,null,null,null,null,null)
+B.Uc=new A.ia(20,B.cjO,B.cQ,null,t.kZ)
 B.ckw=new A.aL("30 XP",null,null,null,null,null,null,null,null)
 B.Ua=new A.ia(30,B.ckw,B.cQ,null,t.kZ)
 B.cjm=new A.aL("50 XP",null,null,null,null,null,null,null,null)
@@ -141678,15 +141679,15 @@ B.cqr=new A.ar7(0,"start")
 B.c8b=new A.ar7(1,"end")
 B.Ih=new A.ar8(0,"nearestOverlay")
 B.c8c=new A.ar8(1,"rootOverlay")
-B.ck4=new A.aL("A little every day beats a lot once in a while.",null,B.c3,B.aG,null,null,null,null,null)
-B.c8e=new A.aN(B.l6,B.ck4,null)
 B.NM=new A.p(!0,B.aD,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.cjY=new A.aL("Offline mode: translates words from the built-in dictionary (over 20,000 words).",null,B.NM,null,null,null,null,null,null)
-B.c8f=new A.aN(B.eA,B.cjY,null)
+B.cjY=new A.aL("Translates with Lughati's dictionary of over 20,000 Arabic words and phrases.",null,B.NM,null,null,null,null,null,null)
+B.c8e=new A.aN(B.eA,B.cjY,null)
+B.ck4=new A.aL("A little every day beats a lot once in a while.",null,B.c3,B.aG,null,null,null,null,null)
+B.c8f=new A.aN(B.l6,B.ck4,null)
 B.pp=new A.a8(4,14,4,6)
 B.dq=new A.p(!0,null,null,null,null,null,null,B.aK,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.cjI=new A.aL("Key words \u2014 tap to hear and save them",null,B.dq,null,null,null,null,null,null)
-B.c8g=new A.aN(B.pp,B.cjI,null)
+B.cjJ=new A.aL("Key words \u2014 tap to hear and save them",null,B.dq,null,null,null,null,null,null)
+B.c8g=new A.aN(B.pp,B.cjJ,null)
 B.UY=new A.a8(0,6,0,0)
 B.chg=new A.p(!0,B.aC,null,null,null,null,16,B.eB,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.cjx=new A.aL("Just kidding. That's exactly why you're here. Let's start from the beginning together!",null,B.chg,B.aG,null,null,null,null,null)
@@ -141699,8 +141700,8 @@ B.cfr=new A.p(!0,B.aC,null,null,null,null,20,null,null,null,null,null,null,null,
 B.cka=new A.aL("\u22ef",null,B.cfr,null,null,null,null,null,null)
 B.S_=new A.Om(B.aj,null,null,B.cka,null)
 B.c8l=new A.aN(B.vF,B.S_,null)
-B.cjS=new A.aL("Examples",null,B.dq,null,null,null,null,null,null)
-B.c8m=new A.aN(B.pp,B.cjS,null)
+B.cjT=new A.aL("Examples",null,B.dq,null,null,null,null,null,null)
+B.c8m=new A.aN(B.pp,B.cjT,null)
 B.Vs=new A.a8(32,32,32,32)
 B.c8n=new A.aN(B.Vs,B.uB,null)
 B.cw=new A.ard(0,"fill")
@@ -141839,10 +141840,10 @@ B.caa=new A.Tc(B.b1,B.D,B.H,B.I,null,B.cC,null,0,B.c_Q,null)
 B.c4s=new A.Vb(B.jj,70,null)
 B.cA=new A.dr(8,null,null,null)
 B.cfe=new A.p(!0,B.t,null,null,null,null,20,B.a4,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.cjG=new A.aL("Talk with Lulu",null,B.cfe,null,null,null,null,null,null)
+B.cjH=new A.aL("Talk with Lulu",null,B.cfe,null,null,null,null,null,null)
 B.cg2=new A.p(!0,B.t,null,null,null,null,null,B.eB,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.cjo=new A.aL("Real conversations with your voice",null,B.cg2,null,null,null,null,null,null)
-B.c01=s([B.cjG,B.cjo],t.p)
+B.c01=s([B.cjH,B.cjo],t.p)
 B.Tn=new A.Si(B.aU,B.D,B.H,B.aW,null,B.cC,null,0,B.c01,null)
 B.VQ=new A.Pk(1,B.dC,B.Tn,null)
 B.bS9=new A.bX(B.q6,30,B.t,null,null)
@@ -142615,25 +142616,25 @@ B.cjD=new A.aL("Log out",null,B.NG,null,null,null,null,null,null)
 B.cjE=new A.aL("Free talk: say any word",null,B.k1,null,null,null,null,null,null)
 B.ceS=new A.p(!0,B.aq,null,null,null,null,null,B.b5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.cjF=new A.aL("Words in this lesson:",null,B.ceS,null,null,null,null,null,null)
-B.cjH=new A.aL("Dirty words on the Lucky Wheel",null,B.NP,null,null,null,null,null,null)
-B.cjJ=new A.aL("If you quit now, you will lose your progress in this lesson.",null,null,null,null,null,null,null,null)
-B.ceX=new A.p(!0,B.t,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.cjK=new A.aL("Top score of the day wins a spin of the swear-word wheel \ud83d\ude08",null,B.ceX,null,null,null,null,null,null)
-B.ciz=new A.p(!0,null,null,null,null,null,30,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.cjL=new A.aL("\ud83d\udc51",null,B.ciz,null,null,null,null,null,null)
-B.cjM=new A.aL("\ud83d\udd1e",null,B.t4,null,null,null,null,null,null)
-B.cjO=new A.aL("Include very vulgar Palestinian swear words (18+)",null,null,null,null,null,null,null,null)
-B.cjP=new A.aL("Quit the test?",null,null,null,null,null,null,null,null)
-B.cjQ=new A.aL("Forgot password?",null,B.dq,null,null,null,null,null,null)
-B.cjT=new A.aL("Jump",null,null,null,null,null,null,null,null)
-B.cfU=new A.p(!0,B.aq,null,null,null,null,null,B.aK,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.cjV=new A.aL("Marhaba! I'm Lulu \ud83d\udc4b\nPick a conversation. I talk, you answer with your voice.",null,B.cfU,null,null,null,null,null,null)
-B.cjW=new A.aL("Speed",null,null,null,null,null,null,null,null)
-B.cjX=new A.aL("Done",null,null,null,null,null,null,null,null)
-B.cjZ=new A.aL("Spend them in the shop!",null,B.c3,null,null,null,null,null,null)
 B.SM=new A.C(1,0.5411764705882353,0.3803921568627451,0,B.w)
 B.ciJ=new A.p(!0,B.SM,null,null,null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.ck_=new A.aL("Device mode: the account is saved on this phone only. For real accounts with passwords, connect Firebase (see README).",null,B.ciJ,null,null,null,null,null,null)
+B.cjG=new A.aL("Your account is saved on this phone only.",null,B.ciJ,null,null,null,null,null,null)
+B.cjI=new A.aL("Dirty words on the Lucky Wheel",null,B.NP,null,null,null,null,null,null)
+B.cjK=new A.aL("If you quit now, you will lose your progress in this lesson.",null,null,null,null,null,null,null,null)
+B.ceX=new A.p(!0,B.t,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.cjL=new A.aL("Top score of the day wins a spin of the swear-word wheel \ud83d\ude08",null,B.ceX,null,null,null,null,null,null)
+B.ciz=new A.p(!0,null,null,null,null,null,30,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.cjM=new A.aL("\ud83d\udc51",null,B.ciz,null,null,null,null,null,null)
+B.cjN=new A.aL("\ud83d\udd1e",null,B.t4,null,null,null,null,null,null)
+B.cjP=new A.aL("Include very vulgar Palestinian swear words (18+)",null,null,null,null,null,null,null,null)
+B.cjQ=new A.aL("Quit the test?",null,null,null,null,null,null,null,null)
+B.cjR=new A.aL("Forgot password?",null,B.dq,null,null,null,null,null,null)
+B.cjU=new A.aL("Jump",null,null,null,null,null,null,null,null)
+B.cfU=new A.p(!0,B.aq,null,null,null,null,null,B.aK,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.cjW=new A.aL("Marhaba! I'm Lulu \ud83d\udc4b\nPick a conversation. I talk, you answer with your voice.",null,B.cfU,null,null,null,null,null,null)
+B.cjX=new A.aL("Speed",null,null,null,null,null,null,null,null)
+B.cjZ=new A.aL("Done",null,null,null,null,null,null,null,null)
+B.ck_=new A.aL("Spend them in the shop!",null,B.c3,null,null,null,null,null,null)
 B.ck0=new A.aL("Shop",null,B.k0,null,null,null,null,null,null)
 B.ck2=new A.aL("Hint",null,null,null,null,null,null,null,null)
 B.ck3=new A.aL("Your stats",null,B.t2,null,null,null,null,null,null)
