@@ -1,10 +1,10 @@
 {
-  "version": "1.0.9",
-  "build": 10,
+  "version": "1.0.10",
+  "build": 11,
   "minBuild": 0,
-  "notes": "Moved to the new address lughatiapp.github.io",
-  "apk": "https://github.com/lughatiapp/lughati/releases/download/v1.0.9/lughati.apk",
+  "notes": "Type with your own phone keyboard. Faster microphone: tap to start, tap again to stop. Christmas theme.",
+  "apk": "https://github.com/lughatiapp/lughati/releases/download/v1.0.10/lughati.apk",
   "apkMB": 68,
-  "apkGithub": "https://github.com/lughatiapp/lughati/releases/download/v1.0.9/lughati.apk",
-  "date": "2026-12-14"
+  "apkGithub": "https://github.com/lughatiapp/lughati/releases/download/v1.0.10/lughati.apk",
+  "date": "2026-12-18"
 }
