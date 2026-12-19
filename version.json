@@ -1,10 +1,11 @@
 {
-  "version": "1.0.10",
-  "build": 11,
+  "version": "1.0.11",
+  "build": 12,
   "minBuild": 0,
-  "notes": "Type with your own phone keyboard. Faster microphone: tap to start, tap again to stop. Christmas theme.",
-  "apk": "https://github.com/lughatiapp/lughati/releases/download/v1.0.10/lughati.apk",
-  "apkMB": 68,
-  "apkGithub": "https://github.com/lughatiapp/lughati/releases/download/v1.0.10/lughati.apk",
-  "date": "2026-12-18"
+  "notes": "Lulu no longer goes quiet. All voices download to your phone. Update from inside the app. New leaderboard. Reset your password with a code by email.",
+  "apk": "https://github.com/lughatiapp/lughati/releases/download/v1.0.11/lughati.apk",
+  "apkMB": 69,
+  "apkBytes": 71999914,
+  "apkGithub": "https://github.com/lughatiapp/lughati/releases/download/v1.0.11/lughati.apk",
+  "date": "2026-12-19"
 }
